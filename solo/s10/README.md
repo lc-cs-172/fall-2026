@@ -46,7 +46,7 @@ Here is an example interaction:
   a right parenthesis.
 * Operators, parentheses, and operands are separated by at least one space.
 * Operators are addition (`+`), subtraction (`-`), multiplication (`*`), and
-  integer division (`\`).
+  integer division (`/`).
 * An uninitialized variable returns the value `0`.
 * Integer literals must be non-negative.
 * A variable is a non-empty string of lowercase letters only (e.g., 'a', 'aa').
